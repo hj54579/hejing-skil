@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="w14">
+  <w:docDefaults>
+    <w:rPrDefault>
+      <w:rPr>
+        <w:rFonts w:ascii="Liberation Serif" w:hAnsi="Liberation Serif" w:eastAsia="Noto Serif CJK SC" w:cs="Noto Sans Devanagari"/>
+        <w:sz w:val="24"/>
+        <w:szCs w:val="24"/>
+        <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="hi-IN"/>
+      </w:rPr>
+    </w:rPrDefault>
+    <w:pPrDefault>
+      <w:pPr>
+        <w:suppressAutoHyphens w:val="true"/>
+      </w:pPr>
+    </w:pPrDefault>
+  </w:docDefaults>
+  <w:style w:type="paragraph" w:styleId="Normal">
+    <w:name w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:widowControl w:val="false"/>
+      <w:bidi w:val="0"/>
+      <w:jc w:val="both"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:eastAsia="宋体" w:cs="Times New Roman"/>
+      <w:color w:val="auto"/>
+      <w:kern w:val="2"/>
+      <w:sz w:val="21"/>
+      <w:szCs w:val="24"/>
+      <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar-SA"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Heading1">
+    <w:name w:val="Heading 1"/>
+    <w:basedOn w:val="Normal"/>
+    <w:next w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:keepNext w:val="true"/>
+      <w:numPr>
+        <w:ilvl w:val="0"/>
+        <w:numId w:val="1"/>
+      </w:numPr>
+      <w:jc w:val="center"/>
+      <w:outlineLvl w:val="0"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="32"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Heading2">
+    <w:name w:val="Heading 2"/>
+    <w:basedOn w:val="Normal"/>
+    <w:next w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:keepNext w:val="true"/>
+      <w:keepLines/>
+      <w:numPr>
+        <w:ilvl w:val="1"/>
+        <w:numId w:val="1"/>
+      </w:numPr>
+      <w:spacing w:lineRule="auto" w:line="415" w:before="260" w:after="260"/>
+      <w:outlineLvl w:val="1"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:eastAsia="黑体" w:cs="Arial"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="32"/>
+      <w:szCs w:val="32"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="Style12">
+    <w:name w:val="默认段落字体"/>
+    <w:qFormat/>
+    <w:rPr/>
+  </w:style>
+  <w:style w:type="character" w:styleId="PageNumber">
+    <w:name w:val="Page Number"/>
+    <w:basedOn w:val="Style12"/>
+    <w:rPr/>
+  </w:style>
+  <w:style w:type="character" w:styleId="FollowedHyperlink">
+    <w:name w:val="FollowedHyperlink"/>
+    <w:rPr>
+      <w:color w:val="800080"/>
+      <w:u w:val="single"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="Emphasis">
+    <w:name w:val="Emphasis"/>
+    <w:qFormat/>
+    <w:rPr>
+      <w:i/>
+      <w:iCs/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="Hyperlink">
+    <w:name w:val="Hyperlink"/>
+    <w:rPr>
+      <w:color w:val="0000FF"/>
+      <w:u w:val="single"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="Style13">
+    <w:name w:val="批注引用"/>
+    <w:qFormat/>
+    <w:rPr>
+      <w:sz w:val="21"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="FootnoteCharacters">
+    <w:name w:val="Footnote Characters"/>
+    <w:qFormat/>
+    <w:rPr>
+      <w:vertAlign w:val="superscript"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="light1">
+    <w:name w:val="light1"/>
+    <w:qFormat/>
+    <w:rPr>
+      <w:color w:val="000000"/>
+      <w:sz w:val="21"/>
+      <w:szCs w:val="21"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="collapsed-def4">
+    <w:name w:val="collapsed-def4"/>
+    <w:qFormat/>
+    <w:rPr>
+      <w:sz w:val="22"/>
+      <w:szCs w:val="22"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="character" w:styleId="highlight">
+    <w:name w:val="highlight"/>
+    <w:basedOn w:val="Style12"/>
+    <w:qFormat/>
+    <w:rPr/>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Heading">
+    <w:name w:val="Heading"/>
+    <w:basedOn w:val="Normal"/>
+    <w:next w:val="BodyText"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:keepNext w:val="true"/>
+      <w:spacing w:before="240" w:after="120"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="Liberation Sans" w:hAnsi="Liberation Sans" w:eastAsia="Noto Sans CJK SC" w:cs="Noto Sans Devanagari"/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="BodyText">
+    <w:name w:val="Body Text"/>
+    <w:basedOn w:val="Normal"/>
+    <w:pPr>
+      <w:spacing w:lineRule="auto" w:line="276" w:before="0" w:after="140"/>
+    </w:pPr>
+    <w:rPr/>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="List">
+    <w:name w:val="List"/>
+    <w:basedOn w:val="BodyText"/>
+    <w:pPr/>
+    <w:rPr>
+      <w:rFonts w:cs="Noto Sans Devanagari"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Caption">
+    <w:name w:val="Caption"/>
+    <w:basedOn w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:suppressLineNumbers/>
+      <w:spacing w:before="120" w:after="120"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:cs="Noto Sans Devanagari"/>
+      <w:i/>
+      <w:iCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Index">
+    <w:name w:val="Index"/>
+    <w:basedOn w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:suppressLineNumbers/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:cs="Noto Sans Devanagari"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Style14">
+    <w:name w:val="批注文字"/>
+    <w:basedOn w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr/>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="BodyTextIndent">
+    <w:name w:val="Body Text Indent"/>
+    <w:basedOn w:val="Normal"/>
+    <w:pPr>
+      <w:ind w:firstLine="425" w:left="0" w:right="0"/>
+    </w:pPr>
+    <w:rPr>
+      <w:szCs w:val="20"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Style15">
+    <w:name w:val="批注框文本"/>
+    <w:basedOn w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr/>
+    <w:rPr>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="HeaderandFooter">
+    <w:name w:val="Header and Footer"/>
+    <w:basedOn w:val="Normal"/>
+    <w:qFormat/>
+    <w:pPr>
+      <w:suppressLineNumbers/>
+      <w:tabs>
+        <w:tab w:val="clear" w:pos="420"/>
+        <w:tab w:val="center" w:pos="4819" w:leader="none"/>
+        <w:tab w:val="right" w:pos="9638" w:leader="none"/>
+      </w:tabs>
+    </w:pPr>
+    <w:rPr/>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Footer">
+    <w:name w:val="Footer"/>
+    <w:basedOn w:val="Normal"/>
+    <w:pPr>
+      <w:tabs>
+        <w:tab w:val="clear" w:pos="420"/>
+        <w:tab w:val="center" w:pos="4153" w:leader="none"/>
+        <w:tab w:val="right" w:pos="8306" w:leader="none"/>
+      </w:tabs>
+      <w:snapToGrid w:val="false"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Header">
+    <w:name w:val="Header"/>
+    <w:basedOn w:val="Normal"/>
+    <w:pPr>
+      <w:pBdr>
+        <w:bottom w:val="single" w:sz="6" w:space="1" w:color="000000"/>
+      </w:pBdr>
+      <w:tabs>
+        <w:tab w:val="clear" w:pos="420"/>
+        <w:tab w:val="center" w:pos="4153" w:leader="none"/>
+        <w:tab w:val="right" w:pos="8306" w:leader="none"/>
+      </w:tabs>
+      <w:snapToGrid w:val="false"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:rPr>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="FootnoteText">
+    <w:name w:val="Footnote Text"/>
+    <w:basedOn w:val="Normal"/>
+    <w:pPr>
+      <w:snapToGrid w:val="false"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:sz w:val="18"/>
+      <w:szCs w:val="18"/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="Style16">
+    <w:name w:val="批注主题"/>
+    <w:basedOn w:val="Style14"/>
+    <w:next w:val="Style14"/>
+    <w:qFormat/>
+    <w:pPr/>
+    <w:rPr>
+      <w:b/>
+      <w:bCs/>
+    </w:rPr>
+  </w:style>
+  <w:style w:type="numbering" w:styleId="WW8Num1">
+    <w:name w:val="WW8Num1"/>
+    <w:qFormat/>
+  </w:style>
+</w:styles>

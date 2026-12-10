@@ -1,0 +1,1287 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<w:document xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" mc:Ignorable="w14 wp14 w15">
+  <w:body>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:b/>
+          <w:sz w:val="36"/>
+          <w:szCs w:val="36"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:b/>
+          <w:sz w:val="30"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+        <w:t xml:space="preserve">从隔离到共融：协作机器人的技术体系、应用现状与发展趋势</w:t></w:r>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:spacing w:lineRule="auto" w:line="360"/>
+        <w:jc w:val="center"/>
+        <w:rPr/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+        </w:rPr>
+        <w:t>李</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+        </w:rPr>
+        <w:t>XX</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:lang w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>（</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>学号：</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>12345</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:lang w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>）</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+        </w:rPr>
+        <w:t xml:space="preserve">  </w:t>
+      </w:r>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:spacing w:lineRule="auto" w:line="360"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:rFonts w:ascii="楷体_GB2312;楷体" w:hAnsi="楷体_GB2312;楷体" w:eastAsia="楷体_GB2312;楷体"/>
+          <w:sz w:val="18"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:sz w:val="18"/>
+        </w:rPr>
+        <w:t>（</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>广西科技师范学院</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>先进制造</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t>工程学院，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>广西</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>柳州</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="仿宋_GB2312" w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>545000</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="仿宋_GB2312" w:hAnsi="仿宋_GB2312" w:eastAsia="仿宋_GB2312"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t>）</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:firstLine="360" w:right="0"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:b w:val="false"/>
+          <w:bCs/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t>摘要</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:b/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:bookmarkStart w:id="0" w:name="OLE_LINK2"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:b/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="0"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">传统工业机器人需要在安全围栏内与人隔离作业，难以适应小批量、多品种的柔性生产需求。协作机器人的出现打破了这一界限，推动制造业迈向人机共融的新范式。本文通过查阅相关文献，系统梳理了协作机器人的发展脉络与国内外现状，剖析了支撑人机共融的核心技术体系，包括本质安全设计、感知与传感系统、力控制与编程方式；分析了协作机器人在3C电子、汽车制造、医疗服务等领域的典型应用；探讨了其与人工智能深度融合的发展趋势及面临的挑战，并结合专业学习谈了对人机共融时代的认识与思考。</w:t></w:r>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:firstLine="356" w:right="0"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:b/>
+          <w:sz w:val="18"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:b w:val="false"/>
+          <w:bCs/>
+          <w:sz w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve">关键词 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:b/>
+          <w:sz w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Tahoma" w:hAnsi="Tahoma" w:cs="Tahoma"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">协作机器人；人机共融；本质安全；力控制；智能制造</w:t></w:r>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:firstLine="556" w:right="0"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:sz w:val="18"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t xml:space="preserve">From Isolation to Collaboration: Technology System, Application Status and Development Trends of Collaborative Robots</w:t></w:r>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">LI XX</w:t></w:r>
+      
+      
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:rPr>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve">(School of Advanced Manufacturing Engineering, Guangxi Science &amp; Technology Normal University, Liuzhou, Guangxi 545000, China)</w:t></w:r>
+      
+      
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:autoSpaceDE w:val="false"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+      </w:pPr>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:autoSpaceDE w:val="false"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:kern w:val="0"/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t>Abstract</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> Traditional industrial robots must work behind safety fences, isolated from human operators, which makes it difficult to meet the demand of flexible production with small batches and high variety. The emergence of collaborative robots (cobots) is breaking this barrier and driving manufacturing toward a new paradigm of human-robot collaboration. Based on a review of related literature, this paper sorts out the development of cobots at home and abroad, analyzes the core technologies supporting human-robot collaboration, including intrinsic safety design, perception and sensor systems, force control and programming methods, and discusses typical applications in 3C electronics, automobile manufacturing and medical services. Finally, the development trend of cobots deeply integrated with artificial intelligence and the challenges ahead are discussed.</w:t></w:r>
+      
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:autoSpaceDE w:val="false"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+        </w:rPr>
+        <w:t>Keywords</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="18"/>
+          <w:szCs w:val="18"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">  collaborative robot; human-robot collaboration; intrinsic safety; force control; intelligent manufacturing</w:t></w:r>
+      
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:autoSpaceDE w:val="false"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:sectPr>
+          <w:headerReference w:type="even" r:id="rId5"/>
+          <w:headerReference w:type="default" r:id="rId6"/>
+          <w:headerReference w:type="first" r:id="rId7"/>
+          <w:type w:val="nextPage"/>
+          <w:pgSz w:w="11906" w:h="16838"/>
+          <w:pgMar w:left="1134" w:right="1134" w:gutter="0" w:header="567" w:top="1134" w:footer="0" w:bottom="1134"/>
+          <w:pgNumType w:fmt="decimal"/>
+          <w:formProt w:val="false"/>
+          <w:titlePg/>
+          <w:textDirection w:val="lrTb"/>
+          <w:docGrid w:type="linesAndChars" w:linePitch="311" w:charSpace="4294966680"/>
+        </w:sectPr>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">一、引言</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">当前，全球制造业正经历着以智能制造为核心的深刻变革。在“工业4.0”和“中国制造2025”战略的推动下，工业机器人作为智能制造的关键装备，其装机量连续多年保持高速增长。然而，传统工业机器人大多需要在安全围栏内独立作业，与人严格隔离，这种“人机隔离”模式虽然保障了安全，却也限制了生产的柔性，难以适应如今小批量、多品种、定制化的市场需求。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">在这样的背景下，协作机器人（Collaborative Robot，简称Cobot）应运而生。它不需要安全围栏，能够与人在同一空间内并肩工作，把机器人的精准高效与人的灵活智能结合起来，代表了机器人技术演进的重要方向。作为机器人工程专业的大一新生，笔者通过专业导论课的学习和文献查阅，以协作机器人为研究对象，系统梳理其发展脉络、核心技术体系、典型应用及发展趋势，以期建立对专业知识体系的整体认识，并思考人机共融时代对机器人工程人才提出的新要求。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">二、协作机器人的发展脉络与现状</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">协作机器人的概念最早可追溯到1996年，美国西北大学的Colgate等人提出了“协作机器人”这一概念并申请了相关专利，其初衷是设计一种能够与人直接物理交互、共同完成任务的机器人。2008年，丹麦优傲机器人公司（Universal Robots）推出首台商业化协作机器人UR5，凭借免围栏、易编程、可快速部署的特点迅速打开市场，被视为协作机器人产业化的起点。此后，ABB于2015年推出双臂协作机器人YuMi，发那科、库卡、安川等工业机器人“四大家族”也相继推出各自的协作机器人产品。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">我国协作机器人产业虽然起步稍晚，但发展迅猛。遨博、节卡、大族、越疆等一批本土企业快速成长，在核心零部件国产化和细分场景应用上不断取得突破。据相关行业报告，中国已连续多年成为全球最大的工业机器人市场，而协作机器人凭借其安全、柔性、易部署的优势，在工业机器人整体市场中的占比持续提升，成为增长最快的细分领域之一。特别是在3C电子、半导体、新能源等新兴行业，协作机器人正在加速渗透。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">与传统工业机器人相比，协作机器人在设计目标上有着本质区别。传统工业机器人追求高速度、高精度、高负载，强调在隔离环境中替代人完成重复性作业；协作机器人则以安全协作为首要目标，强调轻量化、易部署和灵活换产。两者并非相互替代的关系，而是互补共存：在大批量、节拍要求极高的生产线上，传统工业机器人仍是主力；而在小批量、多品种、人机配合工序复杂的场合，协作机器人则展现出独特优势。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">三、协作机器人的核心技术体系</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">协作机器人之所以能够实现人机共融，背后是一整套区别于传统工业机器人的技术体系。通过文献梳理，笔者认为其核心技术主要体现在以下三个方面。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="Times New Roman"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="Times New Roman" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:b/>
+          <w:bCs/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">1. 本质安全设计</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">安全是人机共融的前提。协作机器人在机械设计上普遍采用轻量化结构和圆润无棱角的外形，避免夹伤和磕碰；在驱动上限制输出功率，使机器人即使与人发生碰撞也不会造成严重伤害。更重要的是，国际标准化组织发布的ISO/TS 15066技术规范明确了四种人机协作模式：安全级监控停止、手动引导、速度与分离监控、功率与力限制，并对人体各部位可承受的碰撞力和压强给出了量化阈值，为协作机器人的安全设计提供了依据。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="Times New Roman"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="Times New Roman" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:b/>
+          <w:bCs/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">2. 感知与传感系统</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">要与人安全协作，机器人必须先“感知”人的存在和意图。协作机器人普遍在关节内集成力矩传感器，或在末端安装六维力/力矩传感器，一旦检测到异常接触力便立即减速或停止；机器视觉系统（包括2D相机和3D深度相机）用于识别工件、定位操作对象并监控人的位置；部分产品还采用安全皮肤、激光扫描仪等构建多层次的安全防护。多传感器信息融合，使协作机器人具备了感知非结构化环境的能力，这是它区别于传统“示教再现”机器人的关键。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="Times New Roman"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="Times New Roman" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:b/>
+          <w:bCs/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">3. 力控制与编程方式</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">在控制层面，协作机器人广泛采用阻抗控制、导纳控制等柔顺控制算法，使机器人在与人或环境接触时表现出类似“弹簧”的柔顺特性，而不是刚性对抗。在编程方式上，协作机器人普遍支持拖动示教，即操作者直接牵引机械臂末端沿期望轨迹运动，机器人记录轨迹并复现，配合图形化编程界面，使没有编程经验的一线工人也能在几十分钟内完成部署。近年来，基于深度学习的技能学习、视觉伺服等方法进一步降低了编程门槛。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">四、协作机器人的典型应用场景分析</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">协作机器人“安全、易用、灵活”的特性，使其在多个领域找到了合适的落地点。在3C电子行业，产品更新换代快、装配工序精细，协作机器人可承担螺丝锁付、点胶、检测、上下料等任务，与工人混线作业，快速换型以适应多品种生产。在汽车制造领域，协作机器人用于零部件拧紧、涂胶、装配和质检，填补了全人工与全自动化之间的空白地带。在机床加工行业，协作机器人配合移动底盘组成复合机器人，可实现多台机床之间的自动上下料，显著提高设备利用率。此外，协作机器人还在打磨抛光、焊接等恶劣工序中替代人工，保护工人身体健康。在新能源行业，锂电池、光伏组件的生产对洁净度和一致性要求高，协作机器人被广泛应用于电芯搬运、模组装配、检测等环节，有效降低了人工接触带来的污染与误差。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">值得关注的是，协作机器人的应用正在突破工业边界。在医疗领域，协作机器人被用于手术辅助、康复训练和药品分拣；在新零售领域，咖啡机器人、冰淇淋机器人等成为消费新热点；在科研教育领域，协作机器人也成为高校机器人教学与实验的重要平台。这些新兴应用虽然规模尚小，但展现了人机共融技术的广阔前景。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">五、协作机器人的发展趋势与面临的挑战</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">展望未来，笔者认为协作机器人将沿着三个方向持续演进。一是与人工智能深度融合。随着机器视觉、深度学习乃至大模型技术的发展，协作机器人正从“按程序做事”走向“理解任务做事”，具备更强的自主感知、决策与学习能力，具身智能的兴起更使人们对通用型协作机器人充满期待。二是移动协作一体化。协作机械臂与自主移动机器人（AMR）结合形成的复合机器人，把“手”与“腿”结合起来，可在更大范围内自主作业，是智能工厂物流与操作一体化的重要形态。三是核心零部件国产化。谐波减速器、关节力矩传感器等关键部件的国产替代正在加速，有望进一步降低成本，推动协作机器人在广大中小企业普及。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">与此同时，也必须清醒地看到协作机器人面临的挑战。其一，安全与性能之间存在固有矛盾：为了保证人机协作安全，协作机器人普遍牺牲了负载、速度和精度，如何在安全前提下提升性能是长期课题。其二，安全标准与认证体系仍需完善，不同场景下的风险评估方法有待细化。其三，高端传感器等核心部件在精度和可靠性上与国际先进水平仍有差距。这些问题的突破，有赖于机械、控制、计算机、材料等多学科的协同创新，也正是我们机器人工程专业学生未来大有可为之处。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">通过对协作机器人技术体系的梳理，我也对后续的专业学习有了更清晰的规划。协作机器人是机械设计、传感检测、控制理论与计算机技术深度融合的产物，这要求我在低年级阶段夯实高等数学、大学物理、机械制图与程序设计等基础课程，在高年级阶段重点学习机器人学、自动控制原理、机器视觉与人工智能等核心课程，并积极参加机器人竞赛和科创项目，在实践中加深对理论知识的理解，努力使自己的知识结构与产业发展需求相匹配。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">六、结语</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:ind w:firstLine="416" w:right="0"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+        <w:t xml:space="preserve">从“人机隔离”到“人机共融”，协作机器人的发展折射出机器人技术从单纯追求效率走向追求与人和谐共处的重要转变。通过本次课程论文的文献调研，笔者系统认识了协作机器人的发展脉络、本质安全设计、感知与传感系统、力控制与编程方式及其应用与趋势，深刻体会到机器人工程是一个高度交叉融合的专业，既需要扎实的机械与控制功底，也离不开计算机视觉、人工智能等前沿知识。人机共融的时代刚刚开启，作为机器人工程专业的学生，我将保持对技术的好奇与敬畏，坚持理论与实践并重，夯实基础、紧跟前沿，努力成长为适应这一时代需求的高素质工程人才，为我国智能制造的发展贡献自己的力量。</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:cs="黑体" w:eastAsia="黑体"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t>参考文献</w:t>
+      </w:r>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:hanging="296" w:left="356" w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[1] 王田苗, 陶永. 我国工业机器人技术现状与产业化发展战略[J]. 机械工程学报, 2014, 50(9): 1-13.</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:hanging="296" w:left="356" w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[2] 谭民, 王硕. 机器人技术研究进展[J]. 自动化学报, 2013, 39(7): 963-972.</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:hanging="296" w:left="356" w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[3] 蔡自兴, 谢斌. 机器人学[M]. 3版. 北京: 清华大学出版社, 2015.</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:hanging="296" w:left="356" w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[4] 约翰·J·克雷格. 机器人学导论[M]. 4版. 贠超, 王伟, 译. 北京: 机械工业出版社, 2018.</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:hanging="296" w:left="356" w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[5] Siciliano B, Khatib O. Springer handbook of robotics[M]. 2nd ed. Cham: Springer, 2016.</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:hanging="296" w:left="356" w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[6] Villani V, Pini F, Leali F, et al. Survey on human-robot collaboration in industrial settings: Safety, intuitive interfaces and applications[J]. Mechatronics, 2018, 55: 248-266.</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:ind w:hanging="296" w:left="356" w:right="24"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r><w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="15"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[7] International Organization for Standardization. ISO/TS 15066:2016 Robots and robotic devices—Collaborative robots[S]. Geneva: ISO, 2016.</w:t></w:r></w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:spacing w:lineRule="auto" w:line="240"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="Times New Roman"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="21"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="Times New Roman" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="15"/>
+          <w:szCs w:val="21"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="0"/>
+        </w:numPr>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:spacing w:lineRule="auto" w:line="240"/>
+        <w:ind w:firstLine="476" w:left="0" w:right="0"/>
+        <w:jc w:val="both"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:hAnsi="黑体" w:eastAsia="黑体" w:cs="黑体"/>
+          <w:color w:val="FF0000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="21"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+      </w:pPr>
+      </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="0"/>
+        </w:numPr>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:spacing w:lineRule="auto" w:line="240"/>
+        <w:ind w:hanging="0" w:left="0"/>
+        <w:jc w:val="both"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>查重报告截图</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Normal"/>
+        <w:keepNext w:val="false"/>
+        <w:keepLines w:val="false"/>
+        <w:pageBreakBefore w:val="false"/>
+        <w:widowControl w:val="false"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="0"/>
+        </w:numPr>
+        <w:kinsoku w:val="true"/>
+        <w:overflowPunct w:val="true"/>
+        <w:autoSpaceDE w:val="true"/>
+        <w:bidi w:val="0"/>
+        <w:snapToGrid w:val="true"/>
+        <w:spacing w:lineRule="auto" w:line="240"/>
+        <w:ind w:hanging="0" w:left="0"/>
+        <w:jc w:val="both"/>
+        <w:textAlignment w:val="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="宋体" w:cs="宋体" w:ascii="宋体" w:hAnsi="宋体"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:drawing>
+          <wp:inline distT="0" distB="0" distL="0" distR="0">
+            <wp:extent cx="2921635" cy="2185670"/>
+            <wp:effectExtent l="0" t="0" r="0" b="0"/>
+            <wp:docPr id="1" name="图片 32" descr=""/>
+            <wp:cNvGraphicFramePr>
+              <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+            </wp:cNvGraphicFramePr>
+            <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                  <pic:nvPicPr>
+                    <pic:cNvPr id="1" name="图片 32" descr=""/>
+                    <pic:cNvPicPr>
+                      <a:picLocks noChangeAspect="1" noChangeArrowheads="1"/>
+                    </pic:cNvPicPr>
+                  </pic:nvPicPr>
+                  <pic:blipFill>
+                    <a:blip r:embed="rId8"/>
+                    <a:srcRect l="-3" t="-5" r="-3" b="-5"/>
+                    <a:stretch>
+                      <a:fillRect/>
+                    </a:stretch>
+                  </pic:blipFill>
+                  <pic:spPr bwMode="auto">
+                    <a:xfrm>
+                      <a:off x="0" y="0"/>
+                      <a:ext cx="2921635" cy="2185670"/>
+                    </a:xfrm>
+                    <a:prstGeom prst="rect">
+                      <a:avLst/>
+                    </a:prstGeom>
+                  </pic:spPr>
+                </pic:pic>
+              </a:graphicData>
+            </a:graphic>
+          </wp:inline>
+        </w:drawing>
+      </w:r>
+    </w:p>
+    <w:sectPr>
+      <w:type w:val="continuous"/>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:left="1134" w:right="1134" w:gutter="0" w:header="567" w:top="1134" w:footer="0" w:bottom="1134"/>
+      <w:cols w:num="2" w:space="424" w:equalWidth="true" w:sep="false"/>
+      <w:formProt w:val="false"/>
+      <w:titlePg/>
+      <w:textDirection w:val="lrTb"/>
+      <w:docGrid w:type="linesAndChars" w:linePitch="311" w:charSpace="4294966680"/>
+    </w:sectPr>
+  </w:body>
+</w:document>
